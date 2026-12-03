@@ -326,7 +326,7 @@ local TaskHandlers = {
     UpgradeStyleV2 = Task_UpgradeStyleV2,
 }
 
-local Enabled = false
+local Enabled true
 local RunId = 0
 local Main
 
